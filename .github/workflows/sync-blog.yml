@@ -1,0 +1,61 @@
+name: Sync Latest Blog Posts
+
+on:
+  schedule:
+    - cron: "30 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update Latest Writing from posts.json
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          import urllib.request
+          from pathlib import Path
+
+          with urllib.request.urlopen("https://spchanthru.github.io/posts.json", timeout=20) as resp:
+              posts = json.loads(resp.read().decode("utf-8"))[:5]
+
+          lines = [
+              f"- [{p['title']}]({p['url']}) *({p['category']} · {p['date']})*"
+              for p in posts
+          ]
+          replacement = (
+              "<!-- BLOG-POST-LIST:START -->\n"
+              + "\n".join(lines)
+              + "\n<!-- BLOG-POST-LIST:END -->"
+          )
+
+          readme = Path("README.md")
+          content = readme.read_text(encoding="utf-8")
+          updated = re.sub(
+              r"<!-- BLOG-POST-LIST:START -->.*?<!-- BLOG-POST-LIST:END -->",
+              replacement,
+              content,
+              flags=re.DOTALL,
+          )
+          if updated != content:
+              readme.write_text(updated, encoding="utf-8")
+              print("Updated README.md with latest blog posts.")
+          else:
+              print("README.md already up to date.")
+          PY
+
+      - name: Commit changes if updated
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet README.md; then
+            git add README.md
+            git commit -m "Sync latest blog posts from spchanthru.github.io"
+            git push
+          fi
