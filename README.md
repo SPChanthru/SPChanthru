@@ -12,11 +12,11 @@
 
 ### About Me
 
-- **Education:** M.S. in Information Technology and Management — **Illinois Institute of Technology** (GPA 3.6/4.0, May 2026) · B.E. in Computer Science and Engineering
+- **Education:** M.S. in Information Technology and Management at **Illinois Institute of Technology** (GPA 3.6/4.0, May 2026) and B.E. in Computer Science and Engineering
 - **Experience:**
-  - **Operations & Data Analyst Intern** — Cook County Sheriff's Office (operational & investigative analytics and reporting)
-  - **Google Ads & Analytics Intern** — Sponsor a Pet
-  - **Billing Analyst** — Nu-Tech Engineers
+  - **Operations & Data Analyst Intern**, Cook County Sheriff's Office (operational & investigative analytics and reporting)
+  - **Google Ads & Analytics Intern**, Sponsor a Pet
+  - **Billing Analyst**, Nu-Tech Engineers
 - **Focus:** BI & Reporting, SQL / ETL Pipelines, Python EDA, KPI Design, and Operations Analytics
 - **Location:** Chicago, IL (open to remote, hybrid, or onsite across the US)
 
@@ -25,9 +25,9 @@
 ### Latest Writing ([spchanthru.github.io](https://spchanthru.github.io/))
 
 <!-- BLOG-POST-LIST:START -->
-- [Chicago Didn't Stop Riding the 'L' — It Changed Why](https://spchanthru.github.io/posts/chicago-cta-ridership-shift/) *(Chicago Data · 2026-12-30)*
-- [The Messy SQL Query I Refactored Into 22 Lines (And the Join Bug It Hid)](https://spchanthru.github.io/posts/sql-cte-refactor-teardown/) *(SQL & Python · 2026-12-29)*
-- [Why Most Dashboards Get Opened Once and Forgotten](https://spchanthru.github.io/posts/why-dashboards-get-ignored/) *(BI & KPIs · 2026-12-28)*
+- [Chicago Didn't Stop Riding the 'L'. People Just Changed Why.](https://spchanthru.github.io/posts/chicago-cta-ridership-shift/) *(Chicago Data · 2026-12-30)*
+- [How I Cleaned Up a Messy Reporting SQL Query (And Caught a Double-Counting Bug)](https://spchanthru.github.io/posts/sql-cte-refactor-teardown/) *(SQL & Python · 2026-12-29)*
+- [Why Most Dashboards Get Opened Once and Never Touched Again](https://spchanthru.github.io/posts/why-dashboards-get-ignored/) *(BI & KPIs · 2026-12-28)*
 <!-- BLOG-POST-LIST:END -->
 
 ---
@@ -44,8 +44,8 @@
 | **[IPL 2024 Match Analytics](https://github.com/SPChanthru/EDA-with-IPL_2024-match-records)** | End-to-end exploratory analysis and SQL querying of IPL 2024 team performance, win margins, and player impact | `Python` `Pandas` `Seaborn` `SQL` |
 
 **Live Web & Client Work:**
-- **[CLR Security & Investigation Inc.](https://clr-security.web.app)** — Modern React + TypeScript + Vite + Tailwind web app deployed on Firebase Hosting
-- **[Thimma Polymer](https://spchanthru.github.io/Thimma_Polymers/)** — Multi-page responsive B2B corporate site ([Repo](https://github.com/SPChanthru/Thimma_Polymers))
+- **[CLR Security & Investigation Inc.](https://clr-security.web.app)** (React, TypeScript, Vite, Tailwind, Firebase Hosting)
+- **[Thimma Polymer](https://spchanthru.github.io/Thimma_Polymers/)** (Multi-page responsive B2B corporate site, [Repo](https://github.com/SPChanthru/Thimma_Polymers))
 
 ---
 
