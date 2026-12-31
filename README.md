@@ -2,8 +2,8 @@
 
 **Data & BI Analyst in Chicago** · Turning messy operational and public datasets into clear decisions.
 
-[![Blog](https://img.shields.io/badge/Blog-spchanthru.github.io-0f62fe?style=flat-square&logo=rss&logoColor=white)](https://spchanthru.github.io/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio--spc.web.app-16181d?style=flat-square&logo=googlechrome&logoColor=white)](https://portfolio-spc.web.app/)
+[![Blog](https://img.shields.io/badge/Blog-blog.chanthru.com-0f62fe?style=flat-square&logo=rss&logoColor=white)](https://blog.chanthru.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-chanthru.com-16181d?style=flat-square&logo=googlechrome&logoColor=white)](https://chanthru.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-chanthrusp-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/chanthrusp)
 [![Daily Data Lab](https://img.shields.io/badge/Daily_Lab-SQL%20%C2%B7%20Python%20%C2%B7%20DAX-0e7c5a?style=flat-square&logo=github&logoColor=white)](https://github.com/SPChanthru/daily-data-lab)
 [![Email](https://img.shields.io/badge/Email-spchanthru%40gmail.com-4b5563?style=flat-square&logo=gmail&logoColor=white)](mailto:spchanthru@gmail.com)
@@ -22,12 +22,12 @@
 
 ---
 
-### Latest Writing ([spchanthru.github.io](https://spchanthru.github.io/))
+### Latest Writing ([blog.chanthru.com](https://blog.chanthru.com/))
 
 <!-- BLOG-POST-LIST:START -->
-- [Chicago Didn't Stop Riding the 'L'. People Just Changed Why.](https://spchanthru.github.io/posts/chicago-cta-ridership-shift/) *(Chicago Data · 2026-12-30)*
-- [How I Cleaned Up a Messy Reporting SQL Query (And Caught a Double-Counting Bug)](https://spchanthru.github.io/posts/sql-cte-refactor-teardown/) *(SQL & Python · 2026-12-29)*
-- [Why Most Dashboards Get Opened Once and Never Touched Again](https://spchanthru.github.io/posts/why-dashboards-get-ignored/) *(BI & KPIs · 2026-12-28)*
+- [Chicago Didn't Stop Riding the 'L'. People Just Changed Why.](https://blog.chanthru.com/posts/chicago-cta-ridership-shift/) *(Chicago Data · 2026-12-30)*
+- [How I Cleaned Up a Messy Reporting SQL Query (And Caught a Double-Counting Bug)](https://blog.chanthru.com/posts/sql-cte-refactor-teardown/) *(SQL & Python · 2026-12-29)*
+- [Why Most Dashboards Get Opened Once and Never Touched Again](https://blog.chanthru.com/posts/why-dashboards-get-ignored/) *(BI & KPIs · 2026-12-28)*
 <!-- BLOG-POST-LIST:END -->
 
 ---
@@ -37,7 +37,7 @@
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | **[Daily Data Lab](https://github.com/SPChanthru/daily-data-lab)** | Living daily notebook of real SQL teardowns, Python EDA scripts, Power BI DAX measures, and Chicago open-data queries | `SQL` `Python` `DAX` `Socrata API` |
-| **[Data Analytics Blog](https://github.com/SPChanthru/SPChanthru.github.io)** | Zero-dependency static analytics publication with interactive SVG charts, RSS feed, and canonical cross-post exports ([Live Site](https://spchanthru.github.io/)) | `Python` `HTML/CSS` `GitHub Pages` |
+| **[Data Analytics Blog](https://github.com/SPChanthru/SPChanthru.github.io)** | Zero-dependency static analytics publication with interactive SVG charts, RSS feed, and canonical cross-post exports ([Live Site](https://blog.chanthru.com/)) | `Python` `HTML/CSS` `Cloudflare Pages` |
 | **[Gaming Data Warehouse & ETL](https://github.com/SPChanthru/Gaming_DW_project)** | Automated ETL pipeline ingesting CSV, JSON, and XML into a star-schema dimensional model in Google BigQuery | `Python` `SQL` `BigQuery` `ETL` |
 | **[Power BI Portfolio](https://github.com/SPChanthru/PowerBI)** | Executive KPI dashboards featuring DAX measures and relational data models (Global Gaming Market, Netflix catalog) | `Power BI` `DAX` `Data Modeling` |
 | **[Tableau Sales Dashboard](https://github.com/SPChanthru/Tableau)** | Interactive regional sales & customer acquisition dashboard paired with a Python data generator ([Tableau Public](https://public.tableau.com/app/profile/chanthru.sreekrishnan.premalatha/viz/SalesDashboard_17259220531120/Dashboard1)) | `Tableau` `Python` `Pandas` |

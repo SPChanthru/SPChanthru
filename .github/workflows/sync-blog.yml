@@ -22,7 +22,7 @@ jobs:
           import urllib.request
           from pathlib import Path
 
-          with urllib.request.urlopen("https://spchanthru.github.io/posts.json", timeout=20) as resp:
+          with urllib.request.urlopen("https://blog.chanthru.com/posts.json", timeout=20) as resp:
               posts = json.loads(resp.read().decode("utf-8"))[:5]
 
           lines = [
@@ -56,6 +56,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if ! git diff --quiet README.md; then
             git add README.md
-            git commit -m "Sync latest blog posts from spchanthru.github.io"
+            git commit -m "Sync latest blog posts from blog.chanthru.com"
             git push
           fi
