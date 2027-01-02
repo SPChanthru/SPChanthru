@@ -1,63 +1,61 @@
-# Hi, I'm Chanthru Sreekrishnan Premalatha
+# Chanthru Sreekrishnan Premalatha
 
-**Data & BI Analyst in Chicago** · Turning messy operational and public datasets into clear decisions.
+Data analyst and software builder in Chicago. I turn messy operational and public datasets into clean SQL pipelines, working reports, automation scripts, and fast web apps.
 
-[![Blog](https://img.shields.io/badge/Blog-blog.chanthru.com-0f62fe?style=flat-square&logo=rss&logoColor=white)](https://blog.chanthru.com/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-chanthru.com-16181d?style=flat-square&logo=googlechrome&logoColor=white)](https://chanthru.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-chanthru.com-1a4d6e?style=flat-square&logo=googlechrome&logoColor=white)](https://chanthru.com/)
+[![Blog](https://img.shields.io/badge/Blog-blog.chanthru.com-16181a?style=flat-square&logo=rss&logoColor=white)](https://blog.chanthru.com/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-4b5563?style=flat-square&logo=adobeacrobatreader&logoColor=white)](https://chanthru.com/resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-chanthrusp-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/chanthrusp)
-[![Daily Data Lab](https://img.shields.io/badge/Daily_Lab-SQL%20%C2%B7%20Python%20%C2%B7%20DAX-0e7c5a?style=flat-square&logo=github&logoColor=white)](https://github.com/SPChanthru/daily-data-lab)
 [![Email](https://img.shields.io/badge/Email-spchanthru%40gmail.com-4b5563?style=flat-square&logo=gmail&logoColor=white)](mailto:spchanthru@gmail.com)
 
 ---
 
-### About Me
+### Background
 
-- **Education:** M.S. in Information Technology and Management at **Illinois Institute of Technology** (GPA 3.6/4.0, May 2026) and B.E. in Computer Science and Engineering
+- **Now:** Volunteering on mobile-first web and PWA engineering for **Say No 2 Gambling** (501(c)(3) public health nonprofit in Brooklyn, NY), and open to full-time roles in data, BI, operations, or automation.
+- **Education:** M.S. in Information Technology and Management, **Illinois Institute of Technology** (GPA 3.6/4.0, May 2026); B.E. in Computer Science and Engineering.
 - **Experience:**
-  - **Operations & Data Analyst Intern**, Cook County Sheriff's Office (operational & investigative analytics and reporting)
+  - **Operations Data Analyst Intern & Data Analyst Intern**, Cook County Sheriff's Office (DDSI, Chicago)
   - **Google Ads & Analytics Intern**, Sponsor a Pet
-  - **Billing Analyst**, Nu-Tech Engineers
-- **Focus:** BI & Reporting, SQL / ETL Pipelines, Python EDA, KPI Design, and Operations Analytics
-- **Location:** Chicago, IL (open to remote, hybrid, or onsite across the US)
+  - **Billing Analyst (Part-Time)**, Nu-Tech Engineers
+- **Location:** Chicago, IL (open to remote, hybrid, or onsite across the US).
 
 ---
 
-### Latest Writing ([blog.chanthru.com](https://blog.chanthru.com/))
+### Latest writing ([blog.chanthru.com](https://blog.chanthru.com/))
 
 <!-- BLOG-POST-LIST:START -->
-- [Chicago Didn't Stop Riding the 'L'. People Just Changed Why.](https://blog.chanthru.com/posts/chicago-cta-ridership-shift/) *(Chicago Data · 2026-12-30)*
-- [How I Cleaned Up a Messy Reporting SQL Query (And Caught a Double-Counting Bug)](https://blog.chanthru.com/posts/sql-cte-refactor-teardown/) *(SQL & Python · 2026-12-29)*
-- [Why Most Dashboards Get Opened Once and Never Touched Again](https://blog.chanthru.com/posts/why-dashboards-get-ignored/) *(BI & KPIs · 2026-12-28)*
+- [Chicago Didn't Stop Riding the 'L'. People Just Changed Why.](https://blog.chanthru.com/posts/chicago-cta-ridership-shift/) *(Chicago Data, 2026-12-30)*
+- [How I Cleaned Up a Messy Reporting SQL Query (And Caught a Double-Counting Bug)](https://blog.chanthru.com/posts/sql-cte-refactor-teardown/) *(SQL & Python, 2026-12-29)*
+- [Why Most Dashboards Get Opened Once and Never Touched Again](https://blog.chanthru.com/posts/why-dashboards-get-ignored/) *(BI & KPIs, 2026-12-28)*
 <!-- BLOG-POST-LIST:END -->
 
 ---
 
-### Featured Projects
+### Selected public repositories
 
-| Project | What It Does | Stack |
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Daily Data Lab](https://github.com/SPChanthru/daily-data-lab)** | Living daily notebook of real SQL teardowns, Python EDA scripts, Power BI DAX measures, and Chicago open-data queries | `SQL` `Python` `DAX` `Socrata API` |
-| **[Data Analytics Blog](https://github.com/SPChanthru/SPChanthru.github.io)** | Zero-dependency static analytics publication with interactive SVG charts, RSS feed, and canonical cross-post exports ([Live Site](https://blog.chanthru.com/)) | `Python` `HTML/CSS` `Cloudflare Pages` |
-| **[Gaming Data Warehouse & ETL](https://github.com/SPChanthru/Gaming_DW_project)** | Automated ETL pipeline ingesting CSV, JSON, and XML into a star-schema dimensional model in Google BigQuery | `Python` `SQL` `BigQuery` `ETL` |
-| **[Power BI Portfolio](https://github.com/SPChanthru/PowerBI)** | Executive KPI dashboards featuring DAX measures and relational data models (Global Gaming Market, Netflix catalog) | `Power BI` `DAX` `Data Modeling` |
-| **[Tableau Sales Dashboard](https://github.com/SPChanthru/Tableau)** | Interactive regional sales & customer acquisition dashboard paired with a Python data generator ([Tableau Public](https://public.tableau.com/app/profile/chanthru.sreekrishnan.premalatha/viz/SalesDashboard_17259220531120/Dashboard1)) | `Tableau` `Python` `Pandas` |
-| **[IPL 2024 Match Analytics](https://github.com/SPChanthru/EDA-with-IPL_2024-match-records)** | End-to-end exploratory analysis and SQL querying of IPL 2024 team performance, win margins, and player impact | `Python` `Pandas` `Seaborn` `SQL` |
+| **[Daily Data Lab](https://github.com/SPChanthru/daily-data-lab)** | Public SQL and Python scripts analyzing real open datasets, including Chicago transit and civic records | `SQL` `Python` `GitHub` |
+| **[csv-sanity](https://github.com/SPChanthru/csv-sanity)** | Zero-dependency Python CLI to sanity-check messy CSV files before loading them into SQL or BI tools | `Python` `CLI` |
+| **[Data Analytics Blog](https://github.com/SPChanthru/SPChanthru.github.io)** | Zero-dependency static site generator powering [blog.chanthru.com](https://blog.chanthru.com/), with RSS and JSON feeds | `Python` `HTML/CSS` `Cloudflare Pages` |
+| **[Gaming Data Warehouse & ETL](https://github.com/SPChanthru/Gaming_DW_project)** | Automated Python ETL pipeline ingesting CSV, JSON, and XML into a BigQuery star schema | `Python` `SQL` `BigQuery` `ETL` |
+| **[IPL 2024 Match Analytics](https://github.com/SPChanthru/EDA-with-IPL_2024-match-records)** | Exploratory data analysis and SQL queries on IPL 2024 team performance and match records | `Python` `Pandas` `SQL` |
+| **[Thimma Polymer](https://github.com/SPChanthru/Thimma_Polymers)** | Multi-page responsive B2B corporate site ([Live Site](https://spchanthru.github.io/Thimma_Polymers/)) | `HTML` `CSS` `JavaScript` |
 
-**Live Web & Client Work:**
-- **[CLR Security & Investigation Inc.](https://clr-security.web.app)** (React, TypeScript, Vite, Tailwind, Firebase Hosting)
-- **[Thimma Polymer](https://spchanthru.github.io/Thimma_Polymers/)** (Multi-page responsive B2B corporate site, [Repo](https://github.com/SPChanthru/Thimma_Polymers))
-
----
-
-### Core Toolkit
-
-| Domain | Tools & Technologies |
-| :--- | :--- |
-| **Databases & Querying** | Microsoft SQL Server, Google BigQuery, T-SQL, Window Functions, CTEs, Dimensional Modeling |
-| **Programming & Analysis** | Python (Pandas, NumPy, Matplotlib, Seaborn), R, ETL & Data Cleaning, Statistical EDA |
-| **BI & Visualization** | Power BI (DAX, Power Query), Tableau, Looker Studio, Advanced Excel, SAP |
-| **Web & App Development** | React, TypeScript, Vite, Tailwind CSS, Firebase Hosting, Flutter / Dart |
+**Web & private builds:**
+- **[CLR Security & Investigation Inc.](https://clr-security.web.app)** (React, TypeScript, Vite, Tailwind CSS, Firebase Hosting)
+- **Say No 2 Gambling** (volunteer React, TypeScript, Tailwind CSS, and companion PWA build; currently in client review)
+- **AutoApply** (Python, Supabase, Playwright, and Telegram bot job workflow automation; private repo, walkthrough on request)
+- **FitSynq & Expense Tracker** (Flutter, Dart, Firebase, and ML mobile apps; private repos, demos on request)
 
 ---
 
-*Open to full-time **Data Analyst, BI / Reporting Analyst, Business / Operations Analyst, and Analytics Engineering** roles. Reach out at [spchanthru@gmail.com](mailto:spchanthru@gmail.com) or connect on [LinkedIn](https://linkedin.com/in/chanthrusp).*
+### Tools
+
+- **Data & BI:** Microsoft SQL Server, Google BigQuery, Python (Pandas, NumPy), Power BI, Tableau, Looker Studio, Advanced Excel, SAP, ETL and data cleaning.
+- **Engineering:** React, TypeScript, Vite, Tailwind CSS, HTML, CSS, JavaScript, Flutter, Dart, Firebase, Cloudflare Pages, Git.
+
+---
+
+Reach out at [spchanthru@gmail.com](mailto:spchanthru@gmail.com), see [chanthru.com](https://chanthru.com/), or connect on [LinkedIn](https://linkedin.com/in/chanthrusp).
